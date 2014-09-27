@@ -1,8 +1,8 @@
 Links:
 
-[Interfacing Raspi with the Cobalt panel](https://github.com/uberlinuxguy/rpi-cobalt)
-[RPi Serial Connection](http://elinux.org/RPi_Serial_Connection)
+* [Interfacing Raspi with the Cobalt panel](https://github.com/uberlinuxguy/rpi-cobalt)
+* [RPi Serial Connection](http://elinux.org/RPi_Serial_Connection)
 
 Similar projects:
 
-http://rgbiernat.blogspot.de/2012/11/three-five-pi-raspberry-pi-modding.html
+* http://rgbiernat.blogspot.de/2012/11/three-five-pi-raspberry-pi-modding.html
