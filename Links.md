@@ -3,6 +3,7 @@ Links:
 * [Interfacing Raspi with the Cobalt panel](https://github.com/uberlinuxguy/rpi-cobalt)
 * [RPi Serial Connection](http://elinux.org/RPi_Serial_Connection)
 * [Audio DAC](http://www.hifiberry.com/)
+* [Pi Amp](http://iqaudio.com/?page_id=34)
 
 Similar projects:
 
