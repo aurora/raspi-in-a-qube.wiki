@@ -13,3 +13,4 @@ Similar projects:
 Misc:
 
 * http://www.the-gog.org/qube/
+* http://www.htpcbeginner.com/simple-cheap-raspberry-pi-remote-control/
