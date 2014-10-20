@@ -5,16 +5,16 @@
 * [Audio DAC](http://www.hifiberry.com/)
 * [Pi Amp](http://iqaudio.com/?page_id=34)
 
-## IR Remote control related
+## IR Remote control
 
 * [Simple cheap Raspberry Pi remote control](http://www.htpcbeginner.com/simple-cheap-raspberry-pi-remote-control/)
 * [How to control the gpio on a Raspberry Pi with an IR remote](http://ozzmaker.com/2013/10/24/how-to-control-the-gpio-on-a-raspberry-pi-with-an-ir-remote/)
 
-## GPIO related
+## GPIO
 
 * https://github.com/ronanguilloux/php-gpio
 
-## Media related
+## Streaming
 
 * [Raspberry Pi als Airplay Client](http://www.welzels.de/blog/projekte/raspberry-pi/raspberry-pi-als-airplay-client/)
 
