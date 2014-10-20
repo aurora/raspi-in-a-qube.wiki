@@ -20,8 +20,8 @@
 
 # Similar projects
 
-* http://rgbiernat.blogspot.de/2012/11/three-five-pi-raspberry-pi-modding.html
-* http://www.instructables.com/id/Cobalt-RaQ-Jukebox/all/
+* [Three-Five-Pi Raspberry Pi Modding](http://rgbiernat.blogspot.de/2012/11/three-five-pi-raspberry-pi-modding.html)
+* [Cobalt RaQ Jukebox](http://www.instructables.com/id/Cobalt-RaQ-Jukebox/all/)
 
 # Misc
 
