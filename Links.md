@@ -1,4 +1,4 @@
-# Links:
+# Add-ons
 
 * [Interfacing Raspi with the Cobalt panel](https://github.com/uberlinuxguy/rpi-cobalt)
 * [RPi Serial Connection](http://elinux.org/RPi_Serial_Connection)
@@ -14,12 +14,12 @@
 
 * https://github.com/ronanguilloux/php-gpio
 
-# Similar projects:
+# Similar projects
 
 * http://rgbiernat.blogspot.de/2012/11/three-five-pi-raspberry-pi-modding.html
 * http://www.instructables.com/id/Cobalt-RaQ-Jukebox/all/
 
-# Misc:
+# Misc
 
 * http://www.the-gog.org/qube/
 
