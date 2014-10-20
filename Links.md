@@ -14,6 +14,10 @@
 
 * https://github.com/ronanguilloux/php-gpio
 
+## Media related
+
+* [Raspberry Pi als Airplay Client](http://www.welzels.de/blog/projekte/raspberry-pi/raspberry-pi-als-airplay-client/)
+
 # Similar projects
 
 * http://rgbiernat.blogspot.de/2012/11/three-five-pi-raspberry-pi-modding.html
