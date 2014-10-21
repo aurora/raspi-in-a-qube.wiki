@@ -27,3 +27,9 @@
 
 * http://www.the-gog.org/qube/
 
+# Software
+
+## Video
+
+* https://github.com/popcornmix/omxplayer/
+* http://omxplayer.sconde.net/
