@@ -33,3 +33,8 @@
 
 * https://github.com/popcornmix/omxplayer/
 * http://omxplayer.sconde.net/
+
+# Alternative boards
+
+* [Hummingboard](http://www.solid-run.com/products/hummingboard/linux-sbc-specifications/)
+* [BananaPi](http://www.bananapi.org/p/product.html)
